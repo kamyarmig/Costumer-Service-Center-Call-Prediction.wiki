@@ -17,3 +17,5 @@ Data was obtained from one customer service support in California. The number of
  **Humidity**:Percent
 
  **calls**: Costumer call per hour
+
+It can be seen from Table 1 that the date and time of each sample was given as one feature which made the feature difficult to interpret and incorporate in a model. Therefore, we split the date and time into 4 separate features: month, week day, and hour and we drop date since o This made the total number of features 12 - making it easier to integrate the features into the model. Note that we don’t use “year” since our data is only for one year.
