@@ -6,4 +6,5 @@ In fig 2, we see the same pattern of peaks in different seasons, summer has the 
 ![](<a href="https://ibb.co/kTozr7"><img src="https://preview.ibb.co/i9ver7/pic3.jpg" alt="pic3" border="0"></a>)
 In Fig 3., by looking at the distribution of Calls and seeing probability plot against normal distribution we can see our data is skewed toward right and we have some outliers.
 ![](<a href="https://ibb.co/eNXndn"><img src="https://preview.ibb.co/n5UYJn/pic4.jpg" alt="pic4" border="0"></a>)
-
+A possible remedy for this problem is to use logarithmic transformation. In the following figure, we can see how this transformation changes the distribution of Calls.
+![](<a href="https://ibb.co/jH3gGJ"><img src="https://preview.ibb.co/h6sK3y/pic5.jpg" alt="pic5" border="0"></a>)
