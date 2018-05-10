@@ -1,3 +1,4 @@
 Lasso is an analysis method that performs both variable selection and regularization in order to enhance the prediction accuracy and interpretability of the statistical model it produces. We performed the lasso and did hyper-tuning of Lasso parameter with the same alpha range as in Ridge model. The best alpha value is 0.01 without encoding categorical data and it is 0001 with encoding categorical data. Since the alpha value is small. There is
 not a huge improvement comparing to the previous methods. R squared and RMSE values for this this approach is attached in the comparison table.
-![](<a href="https://ibb.co/eYWh6J"><img src="https://preview.ibb.co/mVBh6J/pic6.jpg" alt="pic6" border="0"></a>)
+(<a href="https://ibb.co/eYWh6J"><img src="https://preview.ibb.co/mVBh6J/pic6.jpg" alt="pic6" border="0"></a>)
+Moreover, in LASSO regression encoding categorical features do not have any impact on the results.
