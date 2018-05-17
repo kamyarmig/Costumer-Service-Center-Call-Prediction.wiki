@@ -1,0 +1,4 @@
+Comparing different methods shows that R squared varies from 0.429 up to 0.762 depends on the complexity and effectiveness of approach, but we don’t get the best result with more complex algorithms (the best result is obtained by using Gradient Boost).
+Also using on hot encode we noticed that this works very well with most machine learning algorithms. Some algorithms, like random forests, handle categorical values
+natively. Then, one hot encoding is not necessary. The process of one hot encoding may seem tedious, however, when the dimension of data is increased, we may use PCA to reduce the dimension of the data.
+<a href="https://ibb.co/fE2Eiy"><img src="https://preview.ibb.co/egSfOy/pic8.jpg" alt="pic8" border="0"></a>
