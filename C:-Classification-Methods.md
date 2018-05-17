@@ -1,0 +1,3 @@
+We thought turning the problem into a classification problem would allow for a better interpretation of how well the model is performing. We turn number of Calls to four different classes: low (1,5), medium (5,10), high (10,25) and extraordinary (25,250). Basically we can find optimum operators to help over the phone by outcome of classification.
+You can see the histogram in the following:
+<a href="https://ibb.co/kht4iy"><img src="https://preview.ibb.co/eA6eGJ/pic9.jpg" alt="pic9" border="0"></a>
